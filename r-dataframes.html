@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shanzay Khan's R data frame exercise: inspecting a dataset, calculating summary statistics, comparing simulated polls, and creating a bar chart with ggplot2.">
+<title>Exploring Data Frames in R | Shanzay Khan</title>
+<style>
+:root{--navy:#17243b;--blue:#607da8;--ink:#263246;--muted:#657286;--cream:#f8f7f3;--line:#e3e8ee}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.75 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{padding:18px max(24px,calc((100% - 900px)/2));border-bottom:1px solid var(--line);background:#fff}nav a{color:var(--navy);text-decoration:none;font-weight:750}
+main{max-width:900px;margin:0 auto;padding:58px 24px 80px}.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:800;color:var(--blue)}
+h1{font:clamp(40px,6vw,62px)/1.08 Georgia,serif;letter-spacing:-.04em;color:var(--navy);margin:14px 0}
+.lead{font-size:18px;color:var(--muted);max-width:740px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;margin-top:25px;box-shadow:0 10px 30px rgba(24,39,61,.04)}
+h2{font:30px/1.2 Georgia,serif;color:var(--navy);margin:0 0 14px}p{margin:0 0 14px}.panel p:last-child{margin-bottom:0}
+figure{margin:24px 0 0;background:#fff;border:1px solid var(--line);padding:12px;border-radius:16px}figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:9px}figcaption{font-size:12px;color:var(--muted);padding:10px 5px 2px}
+.note{border-left:3px solid var(--blue);padding:3px 0 3px 17px;color:var(--muted);font-size:14px;margin-top:18px}
+pre{overflow-x:auto;background:#17243b;color:#edf2f7;border-radius:14px;padding:22px;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.button{display:inline-block;text-decoration:none;border-radius:999px;padding:11px 17px;font-size:13px;font-weight:750}.primary{background:var(--navy);color:white}.secondary{border:1px solid #cbd5df;color:var(--navy);background:white}
+footer{text-align:center;padding:24px;color:#7c8797;font-size:12px}
+</style></head>
+<body>
+<nav><a href="r-programming.html">← Back to R Programming Journal</a></nav>
+<main>
+<div class="eyebrow">Programming · R & RStudio · Data analysis</div>
+<h1>Exploring Data Frames in R</h1>
+<p class="lead">A practical exercise using a sample polling dataset to inspect a data frame, calculate summary statistics, compare values, and create a visualization with ggplot2.</p>
+<section class="panel">
+<h2>What I learned</h2>
+<p>From this chapter and exercise, I learned several operations I can use to explore and understand a data frame in R. Functions such as <code>str()</code>, <code>head()</code>, and <code>summary()</code> helped me examine the structure of a dataset, identify its column names, preview the first rows, and review summary statistics for each variable.</p>
+<p>I also practiced calculating the mean, median, and range. These measures helped me better understand the values in the sample polling data and compare the results from two different polls.</p>
+</section>
+<section class="panel">
+<h2>Comparing the sample poll results</h2>
+<p>In this exercise, I created a data frame containing candidate names and support values from two sample polls, ABC and CBS. The results show Donald with the highest support in both datasets (62 in ABC and 75 in CBS), while Ted also had relatively high values. Donald had the largest difference between the two polls, with a 13-point higher value in CBS.</p>
+<p>I then used <code>pivot_longer()</code> to reshape the data and <code>ggplot2</code> to create a side-by-side bar chart. This made it easier to compare the two sets of values visually.</p>
+<figure><img src="https://blogger.googleusercontent.com/img/a/AVvXsEgedRB2khnwaRdV18rW8g2uE9f_rP_rmhxAR4AzsctPFEzIj5cD9MkE6mjaPE-dIHN4PbDh1-0rn4dAn9eVaJuou56pkjQrkHSEWwEDFxOqgB3vkQq72mckyvxey5guFQllUjd5pMH3_JOW8DH1-XGI3qq6ALFkDDgYL2HUQiVEsNfI34Bery6LGSlAux9y=w425-h182" alt="Screenshot of the R data frame and polling exercise" loading="lazy"><figcaption>Visual from my R exercise showing the sample poll analysis.</figcaption></figure>
+</section>
+<section class="panel">
+<h2>Understanding the limitations</h2>
+<p>The dataset was invented for practice, so the results should not be treated as actual public opinion or polling evidence. There is no sample size, margin of error, respondent demographic information, or documented methodology behind these numbers. The dataset is useful for practicing R skills—creating a data frame, calculating statistics, comparing columns, and plotting a bar chart—but it cannot support real-world conclusions about voter preferences.</p>
+<p>When working with real polling data, I would compare results from reputable organizations and review important details such as the number of people surveyed, the dates the poll was conducted, the population sampled, and the methodology. Checking those details helps determine whether a dataset is reliable and whether comparisons are meaningful.</p>
+<div class="note">Key takeaway: data visualization can make patterns easier to see, but the quality and context of the underlying data determine how much we can trust those patterns.</div>
+</section>
+<section class="panel">
+<h2>R code</h2>
+<p>The code below creates the sample data frame, explores its structure, calculates summary statistics, adds a difference column, and builds and saves a grouped bar chart.</p>
+<pre><code># Define and inspect your data
+Name <- c("Jeb", "Donald", "Ted", "Marco", "Carly", "Hillary", "Bernie")
+
+ABC_poll <- c(4, 62, 51, 21, 2, 14, 15)
+CBS_poll <- c(12, 75, 43, 19, 1, 21, 19)
+
+# Combine into a data frame
+df_polls <- data.frame(Name, ABC_poll, CBS_poll)
+
+str(df_polls)
+head(df_polls)
+summary(df_polls)
+
+# Compute summary statistics for ABC
+mean(df_polls$ABC_poll)
+median(df_polls$ABC_poll)
+range(df_polls$ABC_poll)
+
+# Compute summary statistics for CBS
+mean(df_polls$CBS_poll)
+median(df_polls$CBS_poll)
+range(df_polls$CBS_poll)
+
+# Add a column for the difference between polls
+df_polls$Diff <- df_polls$CBS_poll - df_polls$ABC_poll
+
+# Reshape the data and create a plot
+library(ggplot2)
+library(tidyr)
+
+df_long <- pivot_longer(
+  df_polls,
+  cols = c(ABC_poll, CBS_poll),
+  names_to = "Poll",
+  values_to = "Support"
+)
+
+plt <- ggplot(df_long, aes(x = Name, y = Support, fill = Poll)) +
+  geom_col(position = "dodge") +
+  labs(
+    title = "ABC vs CBS Poll Results",
+    x = "Candidate",
+    y = "Support (%)",
+    caption = "Source: class exercise (data invented)"
+  ) +
+  theme_minimal()
+
+print(plt)
+
+# Save the plot
+ggsave("polls_bar.png", plt, width = 8, height = 5, dpi = 300)</code></pre>
+</section>
+<div class="actions"><a class="button primary" href="r-programming.html">Back to R Programming Journal</a><a class="button secondary" href="projects.html">More projects</a></div>
+</main>
+<footer>© 2026 Shanzay Khan</footer>
+</body></html>
