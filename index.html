@@ -3,76 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shanzay Khan | Information Science & Data Analytics</title>
+<meta name="theme-color" content="#17243b">
+<meta name="description" content="Shanzay Khan's professional portfolio: Information Studies, data analytics, healthcare technology, and operations.">
+<title>Shanzay Khan | Information Studies & Data Analytics</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#172033;--muted:#657084;--accent:#5268a8;--accent2:#8b6fb3;--light:#f5f7fb;--line:#e4e8f0}
-body{font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:var(--ink);background:var(--light)}
-a{color:inherit}
-.nav{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-.nav-inner{max-width:1120px;margin:auto;padding:15px 24px;display:flex;justify-content:space-between;align-items:center}
-.brand{font-weight:800;font-size:20px}.brand span{color:var(--accent)}
-.nav a{text-decoration:none;margin-left:18px;font-size:14px;color:#536078;font-weight:600}.nav a:hover{color:var(--accent)}
-.hero{background:linear-gradient(135deg,#fff 0%,#f3f5fb 58%,#eeeafa 100%);padding:90px 24px 78px;border-bottom:1px solid var(--line)}
-.hero-inner{max-width:1120px;margin:auto}
-.eyebrow{font-size:13px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
-.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.04;max-width:900px;margin-bottom:20px}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{font-size:20px;max-width:760px;color:#596579}
-.buttons{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 17px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid #d7deea;background:#fff}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
-.section{max-width:1120px;margin:auto;padding:70px 24px}.section h2{font-size:32px;margin-bottom:10px}.intro{color:var(--muted);max-width:820px;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 8px 24px rgba(30,45,70,.05)}
-.card h3{margin-bottom:8px;font-size:20px}.card p{color:var(--muted);font-size:15px}
-.card a{display:inline-block;margin-top:16px;font-weight:700;text-decoration:none;color:var(--accent)}
-.about{background:#eef1f7;max-width:none;padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
-.tags{margin-top:15px}.tag{display:inline-block;background:#eef1f7;padding:5px 9px;border-radius:20px;font-size:12px;margin:3px;color:#526078}
-.skill{background:#fff;border:1px solid #dfe4ed;padding:9px 13px;border-radius:9px;font-size:14px;font-weight:600}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
-.personal{background:#fff}.quote{border-left:4px solid var(--accent2);padding-left:18px;color:#536078;font-size:18px}
-.contact{background:var(--ink);color:#fff;max-width:none;padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
-.contact .intro{color:#dce2ed}.contact .btn{background:#fff;color:var(--ink);border-color:#fff}
-.footer{text-align:center;padding:25px;color:#7a8496;font-size:13px;background:#fff}
-@media(max-width:700px){.nav-links{display:none}.hero{padding-top:62px}.section{padding:52px 20px}.about,.contact{padding-left:20px;padding-right:20px}}
+:root{--navy:#17243b;--navy2:#223653;--ink:#202b3c;--muted:#657286;--blue:#607da8;--pale:#edf2f7;--cream:#f8f7f3;--white:#fff;--line:#e3e8ee;--lav:#e9e6f1;--shadow:0 16px 44px rgba(24,39,61,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit} .shell{width:min(1120px,calc(100% - 48px));margin:auto}
+header.site-header{position:sticky;top:0;z-index:20;background:rgba(248,247,243,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(227,232,238,.9)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{text-decoration:none;font-weight:800;letter-spacing:-.04em;font-size:20px;color:var(--navy)}.brand span{color:var(--blue)}.nav-links{display:flex;align-items:center;gap:24px}.nav-links a{text-decoration:none;font-size:13px;font-weight:650;color:#526074}.nav-links a:hover{color:var(--blue)}.nav-links .nav-cta{padding:9px 14px;border:1px solid #cbd5e1;border-radius:999px;color:var(--navy)}
+.hero{background:linear-gradient(125deg,#f8f7f3 0%,#f1f3f5 55%,#e8eaf0 100%);overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(96,125,168,.18);border-radius:50%;right:-180px;top:-230px;box-shadow:0 0 0 42px rgba(96,125,168,.035),0 0 0 88px rgba(96,125,168,.025)}.hero-inner{position:relative;z-index:1;min-height:490px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:42px;padding-top:74px;padding-bottom:82px}.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:800;color:var(--blue)}h1,h2,h3,p{margin-top:0}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(46px,6.2vw,76px);line-height:1.04;letter-spacing:-.045em;color:var(--navy);max-width:760px;margin:18px 0}.hero h1 em{font-style:italic;color:var(--blue)}.hero-copy{max-width:670px;color:#5c6879;font-size:17px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;padding:12px 19px;font-size:13px;font-weight:750;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button.primary{background:var(--navy);color:white}.button.secondary{border:1px solid #cbd4df;background:rgba(255,255,255,.55);color:var(--navy)}.hero-note{justify-self:end;width:min(100%,270px);border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.58);backdrop-filter:blur(10px);padding:24px;border-radius:18px;box-shadow:var(--shadow);transform:rotate(2deg)}.hero-note .note-top{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:800}.hero-note strong{display:block;font:25px/1.18 Georgia,serif;color:var(--navy);margin:12px 0}.hero-note p{font-size:13px;color:var(--muted);margin:0}.note-line{height:1px;background:var(--line);margin:17px 0}.note-tags{display:flex;flex-wrap:wrap;gap:7px}.note-tags span,.tag{font-size:11px;border-radius:999px;padding:5px 9px;background:#edf1f6;color:#53647b}
+.section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}.section-head h2{font:clamp(32px,4vw,44px)/1.1 Georgia,serif;letter-spacing:-.03em;color:var(--navy);margin:9px 0 0}.section-head p{max-width:490px;color:var(--muted);margin:0;font-size:14px}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}.panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 8px 26px rgba(24,39,61,.035)}.panel h3{font-size:18px;color:var(--navy);margin-bottom:10px}.panel p{color:var(--muted);font-size:14px;margin-bottom:0}.education{background:var(--navy);color:white;border-radius:18px;padding:29px;display:flex;flex-direction:column;justify-content:space-between}.education .eyebrow{color:#b9c9df}.education h3{font:27px/1.2 Georgia,serif;margin:12px 0}.education p{color:#d1dae6;font-size:14px}.education .degree-meta{border-top:1px solid rgba(255,255,255,.2);padding-top:17px;margin-top:14px;color:#d1dae6;font-size:12px}
+.experience{background:#eef1f5}.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.experience-card{background:white;border:1px solid #e0e6ed;border-radius:16px;padding:24px}.experience-card .kicker{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:800}.experience-card h3{font-size:18px;color:var(--navy);margin:9px 0 8px}.experience-card p{font-size:13px;color:var(--muted);margin:0}.experience-card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project-card{position:relative;display:flex;flex-direction:column;min-height:235px;background:white;border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 8px 26px rgba(24,39,61,.035);text-decoration:none;transition:transform .2s,box-shadow .2s}.project-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.project-number{font:italic 14px Georgia,serif;color:#8798b1}.project-card h3{font:25px/1.15 Georgia,serif;color:var(--navy);margin:18px 0 9px}.project-card p{font-size:13px;color:var(--muted);margin-bottom:18px}.project-card .project-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto}.project-card .project-foot span{font-size:11px;color:var(--blue);font-weight:800}.arrow{font-size:20px;color:var(--blue)}
+.skills{background:#f0eee9}.skill-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.skill-layout h2{font:clamp(32px,4vw,44px)/1.1 Georgia,serif;color:var(--navy);margin:8px 0 13px}.skill-layout p{font-size:14px;color:var(--muted)}.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.skill-group{background:white;border:1px solid #e3e2dc;border-radius:15px;padding:20px}.skill-group h3{font-size:13px;color:var(--navy);margin:0 0 12px}.skill-pills{display:flex;flex-wrap:wrap;gap:7px}.skill-pills span{font-size:11px;background:#f0f3f6;color:#53647b;padding:6px 9px;border-radius:999px}
+.contact{background:var(--navy);color:white;padding:66px 0}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}.contact h2{font:clamp(34px,4vw,48px)/1.1 Georgia,serif;margin:10px 0}.contact p{color:#d1dae6;font-size:14px;max-width:570px;margin:0}.contact .eyebrow{color:#b9c9df}.contact .button{background:white;color:var(--navy);white-space:nowrap}.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.contact-links a{color:#e2e9f2;font-size:12px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
+footer{padding:22px 0;color:#7c8797;font-size:11px;text-align:center;background:var(--cream)}
+@media(max-width:760px){.shell{width:min(100% - 36px,1120px)}.nav{height:auto;min-height:66px;align-items:flex-start;padding:14px 0}.nav-links{gap:12px;flex-wrap:wrap;justify-content:flex-end}.nav-links a{font-size:11px}.nav-links .nav-cta{padding:5px 9px}.hero-inner{grid-template-columns:1fr;padding:58px 0 65px;gap:28px}.hero-note{justify-self:start;transform:none;width:100%;max-width:400px}.section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:12px}.about-grid,.skill-layout{grid-template-columns:1fr}.timeline,.project-grid{grid-template-columns:1fr}.skill-groups{grid-template-columns:1fr 1fr}.contact-inner{display:block}.contact .button{margin-top:22px}}
+@media(max-width:430px){.nav{display:block}.nav .shell{display:block}.nav-links{justify-content:flex-start;margin-top:10px}.skill-groups{grid-template-columns:1fr}.hero h1{font-size:46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><div class="brand">Shanzay <span>Khan</span></div><div class="nav-links"><a href="#about">About</a><a href="projects.html">Projects</a><a href="healthcare.html">Healthcare</a><a href="hospitality.html">Hospitality</a><a href="datacamp.html">DataCamp</a><a href="project-management.html">Project Management</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
-
-<header class="hero"><div class="hero-inner">
-<div class="eyebrow">Information Science • Data Science & Analytics</div>
-<h1>Hi, I'm Shanzay. I turn <em>data and technology</em> into useful solutions.</h1>
-<p>I’m a University of South Florida Information Science student who enjoys learning how data, people, and technology connect. My portfolio brings together my academic projects, professional experience, healthcare technology interests, and the things that make me who I am.</p>
-<div class="buttons"><a class="btn primary" href="projects.html">Explore My Work</a><a class="btn" href="https://github.com/shanzay28">GitHub</a><a class="btn" href="https://www.linkedin.com/in/shanzaykhan14">LinkedIn</a></div>
-</div></header>
-
-<section id="about" class="section"><h2>About Me</h2>
-<p class="intro">I am pursuing a B.S. in Information Science with a concentration in Data Science & Analytics at the University of South Florida, with an expected graduation in December 2026. My earlier A.S. in Database Technology gave me a foundation in databases and technology that I continue to build through analytics, programming, and information systems coursework.</p>
-<div class="grid">
-<div class="card"><h3>What I Do</h3><p>I work with data, documentation, workflows, information systems, and technology. I enjoy taking information that can feel complicated and organizing it into something clear and useful.</p></div>
-<div class="card"><h3>Where I'm Going</h3><p>I am interested in data analytics, data management, operations analytics, health informatics, and technology-focused roles where I can keep learning and contribute to better decisions.</p></div>
-
+<header class="site-header"><nav class="nav shell" aria-label="Main navigation">
+<a class="brand" href="#top">Shanzay <span>Khan.</span></a>
+<div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Let's connect</a></div>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="hero-inner shell">
+<div>
+<div class="eyebrow">Information Studies · Data Analytics · Technology</div>
+<h1>Making information more <em>meaningful.</em></h1>
+<p class="hero-copy">Hi, I'm Shanzay — a University of South Florida Information Studies student interested in how data, technology, and thoughtful systems can help people and organizations make better decisions.</p>
+<div class="hero-actions"><a class="button primary" href="#projects">Explore my work&nbsp; ↗</a><a class="button secondary" href="https://www.linkedin.com/in/shanzaykhan14" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+</div>
+<aside class="hero-note" aria-label="Portfolio focus">
+<div class="note-top">My focus</div><strong>People, data & better systems.</strong>
+<p>I bring together academic learning, hands-on projects, and experience supporting real-world operations.</p>
+<div class="note-line"></div><div class="note-tags"><span>Analytics</span><span>Healthcare IT</span><span>Operations</span></div>
+</aside>
 </div></section>
 
-<section class="section about"><h2>My Experience</h2><p class="intro">My academic work and professional experience complement each other: school has strengthened my technical skills, while work has taught me how information and technology are used in real organizations.</p>
-<div class="grid">
-<div class="card"><h3>Citi — Operations & Data</h3><p>Experience supporting operational processes, maintaining records and documentation, managing workflows, coordinating with teams, training new employees, and participating in system testing and process improvement.</p><div class="tags"><span class="tag">Operations</span><span class="tag">Documentation</span><span class="tag">UAT</span><span class="tag">Workflow</span></div></div>
-<div class="card"><h3>Tampa Heights Junior Civic Association</h3><p>Data Analyst experience supporting program information, maintaining service records, working with EventBookingEngines, and tracking program performance through CATS.</p><div class="tags"><span class="tag">Data</span><span class="tag">CATS</span><span class="tag">Reporting</span></div></div>
-<div class="card"><h3>Information Science</h3><p>USF coursework has expanded my experience with R, SQL, programming, visualization, databases, health informatics, information behavior, and data-driven problem solving.</p><div class="tags"><span class="tag">USF</span><span class="tag">Analytics</span><span class="tag">Information Science</span></div></div>
+<section id="about" class="section shell">
+<div class="section-head"><div><div class="eyebrow">A little about me</div><h2>Curious by nature.<br>Practical by approach.</h2></div><p>My interests sit at the intersection of information, people, and technology. I enjoy organizing complex information, understanding how systems work, and finding ways to make processes clearer.</p></div>
+<div class="about-grid">
+<div class="panel"><h3>What I'm interested in</h3><p>I'm especially interested in data analytics, information management, business operations, and healthcare technology. Through coursework and professional experience, I've learned to appreciate both the technical side of information and the people who rely on it.</p></div>
+<div class="education"><div><div class="eyebrow">Education</div><h3>University of South Florida</h3><p>Bachelor of Science in Information Studies, with a concentration in Data Science & Analytics.</p></div><div class="degree-meta">Expected graduation: December 2026 · Tampa, Florida</div></div>
+</div>
+</section>
+
+<section id="experience" class="section experience"><div class="shell">
+<div class="section-head"><div><div class="eyebrow">Beyond the classroom</div><h2>Professional experience</h2></div><p>My work experience has strengthened my understanding of accurate information, dependable processes, service, and collaboration across teams.</p></div>
+<div class="timeline">
+<div class="experience-card"><div class="kicker">Operations · Financial services</div><h3>HR Operations Support Analyst — Citi</h3><p>Supported HR operations and employee inquiries in a high-volume environment, working with sensitive records, payroll-related processes, case resolution, documentation, and cross-team coordination.</p><div class="tags"><span class="tag">HR Operations</span><span class="tag">Payroll Support</span><span class="tag">Data Accuracy</span><span class="tag">Case Management</span></div></div>
+<div class="experience-card"><div class="kicker">Community · Data support</div><h3>Data & Program Support</h3><p>Experience supporting program information and service records, helping maintain organized data and track program activity.</p><div class="tags"><span class="tag">Recordkeeping</span><span class="tag">Program Support</span><span class="tag">Reporting</span></div></div>
+</div>
 </div></section>
 
-<section id="projects" class="section"><h2>Featured Projects</h2><p class="intro">A few projects that show how I apply what I learn to real questions and problems.</p><div class="grid">
-<div class="card"><h3>R Programming & Data Analysis</h3><p>Data cleaning, exploratory analysis, geographic mapping, visualization, and text mining using R and RStudio.</p><div class="tags"><span class="tag">R</span><span class="tag">Data Analysis</span><span class="tag">Visualization</span></div><a href="https://github.com/shanzay28/R-programming--projects-">View Repository →</a></div>
-<div class="card"><h3>Java & Python Programming</h3><p>Programming exercises using functions, classes, loops, conditionals, calculations, user input, simulations, and object-oriented programming.</p><div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">OOP</span></div><a href="projects.html">View Projects →</a></div>
-<div class="card"><h3>Healthcare Technology</h3><p>Research and team work exploring wearable technology, remote monitoring, interoperability, and healthcare information systems.</p><div class="tags"><span class="tag">Health Informatics</span><span class="tag">Wearables</span><span class="tag">RPM</span></div><a href="healthcare.html">View Healthcare Work →</a></div>
-<div class="card"><h3>Project Management Plan</h3><p>Case study plan for managing the development of a centralized software-tracking database for a fictional university.</p><div class="tags"><span class="tag">Project Management</span><span class="tag">Database</span><span class="tag">Information Systems</span></div><a href="project-management.html">View Project Plan →</a></div>
+<section id="projects" class="section shell"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Projects & explorations</h2></div><p>A selection of academic and independent work where I explore data, technology, information policy, and real-world systems.</p></div>
+<div class="project-grid">
+<a class="project-card" href="projects.html"><span class="project-number">01 / DATA</span><h3>Programming & data analysis</h3><p>Explore work with R, RStudio, Python, Java, data cleaning, analysis, and visualization.</p><div class="project-foot"><span>VIEW PROJECT COLLECTION</span><b class="arrow">↗</b></div></a>
+<a class="project-card" href="healthcare.html"><span class="project-number">02 / HEALTHCARE</span><h3>Wearables & health technology</h3><p>Research and team work exploring the Oura Ring, remote patient monitoring, interoperability, and healthcare information systems.</p><div class="project-foot"><span>EXPLORE HEALTHCARE WORK</span><b class="arrow">↗</b></div></a>
+<a class="project-card" href="ai-ethics.html"><span class="project-number">03 / RESEARCH & POLICY</span><h3>AI ethics & responsible technology</h3><p>Research into algorithmic bias, transparency, human autonomy, sustainability, and responsible AI governance.</p><div class="project-foot"><span>READ THE CASE STUDY</span><b class="arrow">↗</b></div></a>
+<a class="project-card" href="ai-transparency-act.html"><span class="project-number">04 / INFORMATION POLICY</span><h3>AI Systems Transparency Act</h3><p>A legislative tracing project examining transparency, privacy, accountability, and federal AI policy.</p><div class="project-foot"><span>VIEW POLICY PROJECT</span><b class="arrow">↗</b></div></a>
+<a class="project-card" href="project-management.html"><span class="project-number">05 / SYSTEMS</span><h3>Project management plan</h3><p>A case study plan for developing a centralized software-tracking database for a university.</p><div class="project-foot"><span>VIEW PROJECT PLAN</span><b class="arrow">↗</b></div></a>
+<a class="project-card" href="hospitality.html"><span class="project-number">06 / INDUSTRY RESEARCH</span><h3>Independent Hotel Show Miami 2026</h3><p>A reflection on connected hospitality systems, guest information, operations, and technology-enabled service.</p><div class="project-foot"><span>READ EVENT REPORT</span><b class="arrow">↗</b></div></a>
+</div>
+</section>
 
+<section id="skills" class="section skills"><div class="shell skill-layout">
+<div><div class="eyebrow">Tools & strengths</div><h2>Skills I'm building and applying.</h2><p>I continue to develop these skills through university coursework, hands-on projects, professional work, and independent learning.</p><a class="button secondary" href="datacamp.html">Explore my DataCamp learning ↗</a></div>
+<div class="skill-groups">
+<div class="skill-group"><h3>Data & analytics</h3><div class="skill-pills"><span>R / RStudio</span><span>SQL</span><span>Excel</span><span>Tableau</span><span>Data visualization</span></div></div>
+<div class="skill-group"><h3>Technology</h3><div class="skill-pills"><span>Python</span><span>Java</span><span>GitHub</span><span>Databases</span><span>Information systems</span></div></div>
+<div class="skill-group"><h3>Professional</h3><div class="skill-pills"><span>Process support</span><span>Documentation</span><span>Problem-solving</span><span>Communication</span></div></div>
+<div class="skill-group"><h3>Areas of interest</h3><div class="skill-pills"><span>Health informatics</span><span>Data management</span><span>Operations analytics</span><span>AI policy</span></div></div>
+</div>
 </div></section>
 
-<section id="skills" class="section about"><h2>Skills & Tools</h2><p class="intro">Skills I am developing through coursework, projects, professional experience, and continued learning.</p><div class="skills"><span class="skill">R / RStudio</span><span class="skill">SQL</span><span class="skill">Python</span><span class="skill">Java</span><span class="skill">Tableau</span><span class="skill">Excel</span><span class="skill">GitHub</span><span class="skill">Data Analysis</span><span class="skill">Data Visualization</span><span class="skill">Database Technology</span><span class="skill">Data Management</span><span class="skill">Health Informatics</span><span class="skill">Information Systems</span><span class="skill">Operations Analysis</span></div></section>
-
-<section class="section personal"><h2>A Little More About Me</h2><p class="quote">“I like learning by doing. Whether I am analyzing a dataset, building a project, learning a new programming language, or exploring healthcare technology, I enjoy turning a new challenge into something I can understand and use.”</p></section>
-
-<section id="contact" class="section contact"><h2>Let's Connect</h2><p class="intro">Thanks for visiting my portfolio. I’m always interested in learning, connecting with other professionals, and exploring opportunities where I can use data and technology to solve problems.</p><div class="buttons"><a class="btn" href="https://github.com/shanzay28">GitHub</a><a class="btn" href="https://www.linkedin.com/in/shanzaykhan14">LinkedIn</a></div></section>
-<footer class="footer">© 2026 Shanzay Khan • Information Science | Data Science & Analytics</footer>
-</body></html>
+<section id="contact" class="contact"><div class="shell contact-inner"><div><div class="eyebrow">Keep in touch</div><h2>Let's connect.</h2><p>Thank you for visiting my portfolio. I'm always happy to connect with people working across information, analytics, technology, and healthcare.</p><div class="contact-links"><a href="https://github.com/shanzay28" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/shanzaykhan14" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><a class="button" href="mailto:">Get in touch</a></div></section>
+</main>
+<footer>© 2026 Shanzay Khan · Built as a learning and professional portfolio</footer>
+</body>
+</html>
